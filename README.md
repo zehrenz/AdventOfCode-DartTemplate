@@ -22,9 +22,8 @@ Run `just install`
 
 ## Setup a puzzle
 
-To get a year setup, run `just setup-year <year>`. This will create a new year folder and add it to the main pubspec. It will also set up day 1 automatically
-
-To setup the next day, run `just setup <year> <day>`.
+- `just setup-year <year>` does the inital setup for a new year. This will create a new year folder and add it to the main pubspec. It will also set up day 1 automatically
+- `just setup <year> <day>` sets up subsequent days including fetching that day's input
 
 Not every day has an example input, so you will need to fill those yourself.
 
@@ -38,7 +37,10 @@ To run the tests, run `just test <year> <day>`.
 
 ## Running a day
 
-If you just want to see the output, run `just run <year> <day>` to run the uncompiled code or `just runc <year> <day>` to run the compiled version.
+If you just want to see the output
+
+- `just run <year> <day>` runs the uncompiled code
+- `just runc <year> <day>` runs the compiled version
 
 ## Submitting a day
 
@@ -46,4 +48,7 @@ Once you have a solution, run `just submit <year> <day>`. This will ensure the t
 
 ## Timing your puzzles
 
-Run `just time <year> <day>` to time a specific day or `just time-year <year>` to time a whole year. This will run each day as a best of three runs and save the timings to a year specific readme. All timings are done against the compiled code.
+- `just time <year> <day>` to time a specific day
+- `just time-year <year>` to time a whole year
+
+Either will run each day as a best of three runs and save the timings to a year specific readme. All timings are done against the compiled code.
