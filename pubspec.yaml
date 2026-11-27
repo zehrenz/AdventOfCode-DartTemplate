@@ -1,0 +1,9 @@
+name: _
+publish_to: none
+environment:
+  sdk: ^3.10.0
+dependencies:
+  test: ^1.24.9
+workspace:
+  - "2016"
+  - utils
